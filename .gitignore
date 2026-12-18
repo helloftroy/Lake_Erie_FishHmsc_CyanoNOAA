@@ -8,3 +8,6 @@ __pycache__/
 .Rhistory
 .RData
 .Rproj.user/
+
+# personal notes, kept local only
+/methods_and_results.md
